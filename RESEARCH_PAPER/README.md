@@ -1,4 +1,4 @@
 # Research-Paper
-Proof of getting a research paper acceptance:
+Research paper acceptance email:
 
 ![](IMAGES/11.png)
